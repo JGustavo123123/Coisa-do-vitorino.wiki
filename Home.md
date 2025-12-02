@@ -35,11 +35,7 @@
 * o maior valor e qual posição ele esta
 * o menor valor e em qual posicao ele está
 
-****
 
-***
-
-****
 
 ***
 
